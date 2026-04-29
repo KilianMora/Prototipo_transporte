@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Transporte Fusagasugá</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header style="background: rgba(0,0,0,0.3); padding: 15px;">
+        <h2>📍 Sistema de Transporte Inteligente</h2>
+    </header>
+
+    <h1>🚍 Transporte Fusagasugá</h1>
+
+    <div class="rutas">
+        <div class="card">
+            <h3>Centro - UDEC</h3>
+            <button onclick="consultar('Centro - UDEC')">Ver tiempo</button>
+        </div>
+
+        <div class="card">
+            <h3>Centro - Pekin</h3>
+            <button onclick="consultar('Centro - Pekin')">Ver tiempo</button>
+        </div>
+
+        <div class="card">
+            <h3>Centro - Bosachoque</h3>
+            <button onclick="consultar('Centro - Bosachoque')">Ver tiempo</button>
+        </div>
+    </div>
+
+    <h3 id="resultado">Selecciona una ruta...</h3>
+    <p id="estado"></p>
+
+    <div class="bus">🚌</div>
+
+    <!-- NUEVO: MAPA -->
+    <h2>📍 Tu ubicación en tiempo real</h2>
+    <iframe id="mapa"
+        width="80%"
+        height="300"
+        style="border:0; border-radius:10px;"
+        loading="lazy">
+    </iframe>
+
+    <script src="script.js"></script>
+</body>
+</html>
